@@ -50,14 +50,9 @@ source .venv/bin/activate
 
 pip install -r requirements.txt
 
-# Copy and edit environment variables
-cp .env.example .env  # If provided; otherwise create .env
-
 # Run the app (choose the command that matches your entry point)
-# Example if using FastAPI/Starlette:
 # uvicorn app.main:app --reload --host 0.0.0.0 --port 8000
-# Example if using a plain Python entry:
-# python -m app
+
 ```
 
 ### Run with Docker

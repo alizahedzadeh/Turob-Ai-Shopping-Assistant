@@ -1,0 +1,109 @@
+### Scenario: برد یخچال فریزر دوو مدل R15
+POST http://localhost:8000/chat
+Content-Type: application/json
+
+{
+  "chat_id": "t775-26302d04-2eee-45d9-98dd-930edb976981",
+  "messages": [
+    { "type": "text", "content": "سلام، می‌خواستم درباره وضعیت محصول \"برد یخچال فریزر دوو مدل R15\" اطلاعاتی بگیرم. آیا این محصول نو است یا خیر؟" }
+  ]
+}
+
+### Scenario: پکیج دیواری لورچ آدنا 32 هزار
+POST http://localhost:8000/chat
+Content-Type: application/json
+
+{
+  "chat_id": "t775-26302d04-2eee-45d9-98dd-930edb976982",
+  "messages": [
+    { "type": "text", "content": "متوسط قیمت پکیج دیواری لورچ مدل آدنا ظرفیت ۳۲ هزار چقدر است؟" }
+  ]
+}
+
+### Scenario: تابلو نقاشی هدیه هنری G0231
+POST http://localhost:8000/chat
+Content-Type: application/json
+
+{
+  "chat_id": "t116-e506438a-9981-404e-abbd-f0bcbf4c5992",
+  "messages": [
+    { "type": "text", "content": "من دنبال خرید تابلو نقاشی هدیه هنری مدل G0231 هستم." }
+  ]
+}
+
+### Scenario: فرش طلایی جدید الماس سیلور 1200 شانه
+POST http://localhost:8000/chat
+Content-Type: application/json
+
+{
+  "chat_id": "t866-1b10f256-a45b-45d2-b30f-9900b8e16dc4",
+  "messages": [
+    { "type": "text", "content": "می‌خواستم بپرسم اندازه و متراژ فرش طلایی جدید الماس سیلور 1200 شانه چقدر است؟" }
+  ]
+}
+
+### Scenario: شمع تزیینی شمعدونی پیچی سبز
+POST http://localhost:8000/chat
+Content-Type: application/json
+
+{
+  "chat_id": "t149-239ef493-082f-4138-b1f7-cda9a9ddacfa",
+  "messages": [
+    { "type": "text", "content": "لطفاً شمع تزیینی شمعدونی پیچی سبز با ارتفاع ۲۵ سانتی‌متر را می‌خواهم." }
+  ]
+}
+
+### Scenario: آبمیوه گیری جنرال GE9845
+POST http://localhost:8000/chat
+Content-Type: application/json
+
+{
+  "chat_id": "t765-f3a2f07f-d3af-44b5-b73b-d57f086114b9",
+  "messages": [
+    { "type": "text", "content": "آبمیوه گیری جنرال مدل GE9845 چند کاره: این پایه چند فروشگاه با ضمانت دارد؟" }
+  ]
+}
+
+### Scenario: کولر گازی پاکشوما MPF 18CH
+POST http://localhost:8000/chat
+Content-Type: application/json
+
+{
+  "chat_id": "t828-cbe7260c-209b-4ec2-8052-5287a6524a3e",
+  "messages": [
+    { "type": "text", "content": "ویژگی مبرد کولر گازی پاکشوما مدل MPF 18CH با ظرفیت ۱۸ هزار چیست؟" }
+  ]
+}
+
+### Scenario: لوستر رومالوستر ML-73
+POST http://localhost:8000/chat
+Content-Type: application/json
+
+{
+  "chat_id": "t844-449ee740-41f5-40d0-aacd-041c44cceebb",
+  "messages": [
+    { "type": "text", "content": "آیا می‌توانید اطلاعاتی درباره جنس لوستر لاینر مولکولی هفت شعله | مناسب آشپزخانه مدل خطی | کد ML-73 | برند رومالوستر به من بدهید؟" }
+  ]
+}
+
+### Scenario: غذاساز کنوود FDP65
+POST http://localhost:8000/chat
+Content-Type: application/json
+
+{
+  "chat_id": "t762-2c65be1a-3b6f-4732-a758-8ba6ccfcf7aa",
+  "messages": [
+    { "type": "text", "content": "غذاساز کنوود مدل FDP65: این محصول چند فروشگاه دارد؟" }
+  ]
+}
+
+### Scenario: چای ساز بوش PB-78TS
+POST http://localhost:8000/chat
+Content-Type: application/json
+
+{
+  "chat_id": "t774-05c5aa50-c1ee-46b2-8068-e4ff3e8f26ec",
+  "messages": [
+    { "type": "text", "content": "قیمت متوسط چای ساز بوش مدل PB-78TS ظرفیت ۲.۵ لیتر با کتری پیرکس در شهر قم چقدر است؟" }
+  ]
+}

@@ -1,0 +1,106 @@
+# -------------------
+# سناریو ۰ (Sanity)
+# -------------------
+
+POST http://localhost:8000/chat
+Content-Type: application/json
+
+{
+  "chat_id": "sanity-check-member-key",
+  "messages": [{"type": "text", "content": "return member random key: abc-def-123"}] 
+}
+###
+POST http://localhost:8000/chat
+Content-Type: application/json
+
+{
+  "chat_id": "sanity-check-ping",
+  "messages": [{"type":"text","content":"ping"}]
+}
+
+###
+
+POST http://localhost:8000/chat
+Content-Type: application/json
+
+{
+  "chat_id": "sanity-check-base-key",
+  "messages": [{"type":"text","content":"return base random key: 123e4567-e89b-12d3-a456-426614174000"}]
+}
+
+###
+
+
+
+# -------------------
+# Deploy endpoint
+# -------------------
+
+POST https://scorpian-agent.darkube.app/chat
+Content-Type: application/json
+
+{
+  "chat_id": "sanity-check-ping",
+  "messages": [{"type":"text","content":"ping"}]
+}
+
+###
+
+POST https://scorpian-agent.darkube.app/chat
+Content-Type: application/json
+
+{
+  "chat_id": "sanity-check-base-key",
+  "messages": [{"type":"text","content":"return base random key: 123e4567-e89b-12d3-a456-426614174000"}]
+}
+
+###
+
+POST https://scorpian-agent.darkube.app/chat
+Content-Type: application/json
+
+{
+  "chat_id": "sanity-check-member-key",
+  "messages": [{"type":"text","content":"return member random key: abc-def-123"}]
+}
+
+# -------------------
+# نمونه درخواست‌های داوری واقعی (Scenario > 0)
+# -------------------
+
+POST http://localhost:8000/chat
+Content-Type: application/json
+{
+  "chat_id": "t143-7a4570d2-3fb1-408f-ac46-56ba103175d7",
+  "messages": [{"type":"text","content":"لطفاً پرده با طرح چتر و برج ایفل و کد W4838 را می‌خواستم."}]
+}
+
+###
+
+POST http://localhost:8000/chat
+Content-Type: application/json
+
+{
+  "chat_id": "t774-82d0aed2-ca7e-4cd8-bfc3-9529f0f6427c",
+  "messages": [{"type":"text","content":"قیمت متوسط چای ساز بوش مدل PB-78TS ظرفیت ۲.۵ لیتر با کتری پیرکس در شهر قم چقدر است؟"}]
+}
+
+###
+
+POST http://localhost:8000/chat
+Content-Type: application/json
+
+{
+  "chat_id": "t762-1ca8432c-376f-4237-a66f-4f9493590970",
+  "messages": [{"type":"text","content":"غذاساز کنوود مدل FDP65: این محصول چند فروشگاه دارد؟"}]
+}
+
+###
+
+POST http://localhost:8000/chat
+Content-Type: application/json
+
+{
+  "chat_id": "t116-4d0ef281-2e1d-4605-824a-582689c0b545",
+  "messages": [{"type":"text","content":"من دنبال خرید تابلو نقاشی هدیه هنری مدل G0231 هستم."}]
+}
